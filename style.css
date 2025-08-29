@@ -1,0 +1,21 @@
+.cards{
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+.card{
+  flex: 1 1 200px;
+  height: 150px;
+  background: indigo;
+  color: silver;
+  display: grid;
+  font-size: 1.3em;
+  place-items: center;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover{
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 10PX 20px rgba(0,0,0,0.1);
+}
